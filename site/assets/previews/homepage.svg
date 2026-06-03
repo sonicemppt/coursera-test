@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1600" viewBox="0 0 1440 1600" role="img" aria-labelledby="title desc">
+  <title id="title">Overseas Ads OS homepage preview</title>
+  <desc id="desc">Static visual preview of the overseas ecommerce advertising operations landing page.</desc>
+  <defs>
+    <radialGradient id="bg1" cx="15%" cy="10%" r="45%"><stop stop-color="#7c5cff" stop-opacity="0.45"/><stop offset="1" stop-color="#08111f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="bg2" cx="85%" cy="0%" r="40%"><stop stop-color="#2ee59d" stop-opacity="0.25"/><stop offset="1" stop-color="#08111f" stop-opacity="0"/></radialGradient>
+    <linearGradient id="brand" x1="0" x2="1"><stop stop-color="#7c5cff"/><stop offset="1" stop-color="#2ee59d"/></linearGradient>
+    <linearGradient id="panel" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ffffff" stop-opacity="0.16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000000" flood-opacity="0.35"/></filter>
+    <style>
+      .text{font-family:Inter,Arial,'Microsoft YaHei',sans-serif;fill:#f7fbff}.muted{fill:#a8b6c9}.green{fill:#2ee59d}.small{font-size:22px}.body{font-size:30px}.h1{font-size:78px;font-weight:800;letter-spacing:-5px}.h2{font-size:46px;font-weight:800;letter-spacing:-2px}.label{font-size:20px;font-weight:700}.card{fill:#ffffff;fill-opacity:.08;stroke:#ffffff;stroke-opacity:.1}.pill{fill:#ffffff;fill-opacity:.1}.badge{fill:#2ee59d;fill-opacity:.16}.warn{fill:#ffd166;fill-opacity:.16}.danger{fill:#ff6b6b;fill-opacity:.16}
+    </style>
+  </defs>
+  <rect width="1440" height="1600" fill="#08111f"/>
+  <rect width="1440" height="1600" fill="url(#bg1)"/>
+  <rect width="1440" height="1600" fill="url(#bg2)"/>
+
+  <rect x="0" y="0" width="1440" height="86" fill="#08111f" fill-opacity=".78"/>
+  <rect x="120" y="24" width="38" height="38" rx="14" fill="url(#brand)"/>
+  <text x="169" y="51" class="text label">Overseas Ads OS</text>
+  <text x="690" y="51" class="muted small">能力</text><text x="760" y="51" class="muted small">流程</text><text x="830" y="51" class="muted small">预算测算</text><text x="955" y="51" class="muted small">规则引擎</text><text x="1085" y="51" class="muted small">看板</text>
+  <rect x="1190" y="20" width="130" height="46" rx="23" fill="#7c5cff"/><text x="1215" y="51" class="text small">开始测算</text>
+
+  <text x="120" y="190" class="green label">GLOBAL ECOMMERCE GROWTH PLATFORM</text>
+  <text x="120" y="285" class="text h1">把海外电商广告投放</text>
+  <text x="120" y="372" class="text h1">做成增长系统</text>
+  <text x="120" y="440" class="muted body">统一管理渠道开户、素材测试、预算分配、ROI 归因和自动化优化。</text>
+  <rect x="120" y="490" width="170" height="52" rx="26" fill="#7c5cff"/><text x="148" y="525" class="text small">查看平台能力</text>
+  <rect x="308" y="490" width="170" height="52" rx="26" class="pill"/><text x="336" y="525" class="text small">了解实施路径</text>
+  <g transform="translate(120 585)"><rect width="110" height="38" rx="19" class="pill"/><text x="18" y="26" class="text small">Meta Ads</text><rect x="126" width="170" height="38" rx="19" class="pill"/><text x="144" y="26" class="text small">Google Shopping</text><rect x="312" width="125" height="38" rx="19" class="pill"/><text x="330" y="26" class="text small">TikTok Ads</text></g>
+
+  <g filter="url(#shadow)">
+    <rect x="790" y="145" width="530" height="530" rx="28" fill="url(#panel)" stroke="#ffffff" stroke-opacity=".15"/>
+    <circle cx="815" cy="180" r="7" fill="#2ee59d"/><text x="835" y="188" class="text label">跨渠道增长驾驶舱</text>
+    <g transform="translate(825 230)"><rect width="140" height="92" rx="18" class="card"/><text x="20" y="34" class="muted small">ROAS</text><text x="20" y="72" class="text h2">4.82x</text></g>
+    <g transform="translate(980 230)"><rect width="140" height="92" rx="18" class="card"/><text x="20" y="34" class="muted small">订单增长</text><text x="20" y="72" class="text h2">+38%</text></g>
+    <g transform="translate(1135 230)"><rect width="140" height="92" rx="18" class="card"/><text x="20" y="34" class="muted small">CPA</text><text x="20" y="72" class="text h2">$8.74</text></g>
+    <rect x="825" y="350" width="450" height="190" rx="20" class="card"/>
+    <text x="850" y="390" class="text label">预算消耗与回收</text>
+    <g transform="translate(860 425)"><rect y="58" width="36" height="82" rx="15" fill="url(#brand)"/><rect x="55" y="28" width="36" height="112" rx="15" fill="url(#brand)"/><rect x="110" y="44" width="36" height="96" rx="15" fill="url(#brand)"/><rect x="165" y="0" width="36" height="140" rx="15" fill="url(#brand)"/><rect x="220" y="24" width="36" height="116" rx="15" fill="url(#brand)"/><rect x="275" y="8" width="36" height="132" rx="15" fill="url(#brand)"/><rect x="330" y="34" width="36" height="106" rx="15" fill="url(#brand)"/></g>
+    <rect x="825" y="565" width="450" height="54" rx="18" class="pill"/><text x="850" y="600" class="text small">US｜春季新品 · Meta + TikTok</text><rect x="1195" y="577" width="56" height="30" rx="15" class="badge"/><text x="1206" y="599" class="green small">扩量</text>
+  </g>
+
+  <text x="120" y="790" class="text h2">投放计划 + 规则引擎</text>
+  <text x="120" y="840" class="muted body">生成 Campaign 命名、渠道预算拆分，并根据 ROAS、CPA、库存给出优化建议。</text>
+  <g transform="translate(120 880)"><rect width="84" height="42" rx="21" fill="#7c5cff"/><text x="24" y="29" class="text small">全部</text><rect x="98" width="84" height="42" rx="21" class="pill"/><text x="122" y="29" class="text small">扩量</text><rect x="196" width="84" height="42" rx="21" class="pill"/><text x="220" y="29" class="text small">观察</text><rect x="294" width="84" height="42" rx="21" class="pill"/><text x="318" y="29" class="text small">止损</text></g>
+  <g transform="translate(705 760)">
+    <rect width="615" height="290" rx="26" class="card"/>
+    <rect x="24" y="24" width="170" height="82" rx="18" fill="#000" fill-opacity=".18"/><text x="44" y="56" class="muted small">Campaigns</text><text x="44" y="92" class="text h2">4</text>
+    <rect x="214" y="24" width="170" height="82" rx="18" fill="#000" fill-opacity=".18"/><text x="234" y="56" class="muted small">Avg ROAS</text><text x="234" y="92" class="text h2">3.9x</text>
+    <rect x="404" y="24" width="170" height="82" rx="18" fill="#000" fill-opacity=".18"/><text x="424" y="56" class="muted small">Budget Shift</text><text x="424" y="92" class="text h2">$2,790</text>
+    <rect x="24" y="126" width="567" height="58" rx="16" class="pill"/><text x="44" y="162" class="text small">US Summer Launch · ROAS 5.1x</text><rect x="462" y="140" width="100" height="30" rx="15" class="badge"/><text x="477" y="162" class="green small">提高预算</text>
+    <rect x="24" y="198" width="567" height="58" rx="16" class="pill"/><text x="44" y="234" class="text small">DE Prime Retargeting · ROAS 2.2x</text><rect x="462" y="212" width="100" height="30" rx="15" class="danger"/><text x="477" y="234" fill="#ffc0c0" font-size="22" font-family="Arial">暂停低效</text>
+  </g>
+
+  <text x="120" y="1160" class="text h2">投放运营看板</text>
+  <rect x="1190" y="1118" width="130" height="46" rx="23" class="pill"/><text x="1220" y="1149" class="text small">导出 CSV</text>
+  <g transform="translate(120 1200)"><rect width="365" height="86" rx="18" class="card"/><text x="24" y="34" class="muted small">Active Campaigns</text><text x="24" y="70" class="text h2">4</text><rect x="390" width="365" height="86" rx="18" class="card"/><text x="414" y="34" class="muted small">Total Spend</text><text x="414" y="70" class="text h2">$26,560</text><rect x="780" width="365" height="86" rx="18" class="card"/><text x="804" y="34" class="muted small">Weighted ROAS</text><text x="804" y="70" class="text h2">4.4x</text></g>
+  <rect x="120" y="1320" width="1200" height="180" rx="24" class="card"/>
+  <text x="150" y="1370" class="muted small">Campaign</text><text x="520" y="1370" class="muted small">市场</text><text x="650" y="1370" class="muted small">渠道</text><text x="875" y="1370" class="muted small">花费</text><text x="1040" y="1370" class="muted small">ROAS</text><text x="1160" y="1370" class="muted small">系统建议</text>
+  <line x1="150" y1="1390" x2="1290" y2="1390" stroke="#fff" stroke-opacity=".1"/>
+  <text x="150" y="1435" class="text small">US Summer Launch</text><text x="520" y="1435" class="text small">US</text><text x="650" y="1435" class="text small">Meta + TikTok</text><text x="875" y="1435" class="text small">$12,840</text><text x="1040" y="1435" class="text small">5.1x</text>
+  <text x="150" y="1480" class="text small">SEA Creator Spark</text><text x="520" y="1480" class="text small">SEA</text><text x="650" y="1480" class="text small">TikTok Ads</text><text x="875" y="1480" class="text small">$6,480</text><text x="1040" y="1480" class="text small">4.7x</text>
+</svg>
