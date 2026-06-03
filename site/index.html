@@ -1,11 +1,310 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Hello Coursera!</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Overseas Ads OS｜海外电商投放平台</title>
+  <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
-<h1>Hello Cousera!</h1>	
+  <header class="topbar">
+    <nav class="container nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="Overseas Ads OS 首页">
+        <span class="logo-mark">↗</span>
+        <span>Overseas Ads OS</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">能力</a>
+        <a href="#workflow">流程</a>
+        <a href="#optimizer">预算测算</a>
+        <a href="#planner">投放计划</a>
+        <a href="#rules">规则引擎</a>
+        <a href="#report">看板</a>
+      </div>
+      <a class="btn primary" href="#optimizer">开始测算</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Global Ecommerce Growth Platform</span>
+          <h1>把海外电商广告投放，做成一套可复制的增长系统。</h1>
+          <p class="lead">面向 DTC 独立站、Amazon、TikTok Shop 与 Shopify 商家，统一管理渠道开户、素材测试、预算分配、ROI 归因和自动化优化。</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#features">查看平台能力</a>
+            <a class="btn" href="#workflow">了解实施路径</a>
+          </div>
+          <div class="trust-row" aria-label="支持的平台">
+            <span class="pill">Meta Ads</span>
+            <span class="pill">Google Shopping</span>
+            <span class="pill">TikTok Ads</span>
+            <span class="pill">Amazon DSP</span>
+          </div>
+        </div>
+
+        <aside class="dashboard" aria-label="投放数据总览示例">
+          <div class="dash-header">
+            <div class="dash-title"><span class="status-dot"></span>跨渠道增长驾驶舱</div>
+            <div class="mini-tabs"><span class="active">7天</span><span>30天</span><span>90天</span></div>
+          </div>
+          <div class="metric-grid">
+            <div class="metric"><small>ROAS</small><strong>4.82x</strong></div>
+            <div class="metric"><small>订单增长</small><strong>+38%</strong></div>
+            <div class="metric"><small>CPA</small><strong>$8.74</strong></div>
+          </div>
+          <div class="glass-card">
+            <div class="card-head">
+              <strong>预算消耗与回收</strong>
+              <span class="badge">AI 自动优化</span>
+            </div>
+            <div class="chart" aria-hidden="true">
+              <span class="bar" style="height: 42%"></span>
+              <span class="bar" style="height: 64%"></span>
+              <span class="bar" style="height: 52%"></span>
+              <span class="bar" style="height: 78%"></span>
+              <span class="bar" style="height: 68%"></span>
+              <span class="bar" style="height: 90%"></span>
+              <span class="bar" style="height: 74%"></span>
+            </div>
+          </div>
+          <div class="campaign-list">
+            <div class="campaign-row"><div><strong>US｜春季新品</strong><span>Meta + TikTok</span></div><span class="badge">扩量</span></div>
+            <div class="campaign-row"><div><strong>UK｜品牌词防守</strong><span>Google Search</span></div><span class="badge warn">观察</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>从开户、投放到复盘，一页站点即可表达完整产品闭环。</h2>
+          <p>当前项目是静态 GitHub Pages 站点，所以最适合先实现一个高保真营销落地页；后续再拆成组件、接入真实 API 与账户权限。</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">🌍</div>
+            <h3>多市场投放编排</h3>
+            <p>按国家、语言、币种和渠道批量创建 Campaign，沉淀可复制的选品、人群和素材组合。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3>预算与出价优化</h3>
+            <p>用目标 ROAS、毛利率和库存状态驱动预算分配，自动识别扩量、降本与止损动作。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎬</div>
+            <h3>素材测试流水线</h3>
+            <p>管理视频、图片、落地页和文案版本，追踪首购成本、加购率与复购贡献。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow">
+      <div class="container">
+        <div class="section-head">
+          <h2>推荐实现路径</h2>
+          <p>先用静态页面验证信息架构，再逐步升级成可登录、可投放、可分析的 SaaS 应用。</p>
+        </div>
+        <div class="workflow">
+          <article class="step">
+            <h3>定位 MVP</h3>
+            <p>落地页展示产品价值、核心模块、客户案例与演示入口，快速给业务方确认方向。</p>
+          </article>
+          <article class="step">
+            <h3>数据模型</h3>
+            <p>抽象 Campaign、Ad Set、Creative、Order、Cost、Attribution 等核心实体。</p>
+          </article>
+          <article class="step">
+            <h3>渠道接入</h3>
+            <p>从 Google、Meta、TikTok 的报表 API 开始，先做数据聚合，再做自动化投放。</p>
+          </article>
+          <article class="step">
+            <h3>智能优化</h3>
+            <p>基于阈值规则与预测模型输出扩量、暂停、换素材和预算迁移建议。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="optimizer">
+      <div class="container budget-layout">
+        <div class="budget-card">
+          <div class="section-head">
+            <h2>预算测算器</h2>
+            <p>用简单交互模拟投放平台中最常见的预算、订单与 ROAS 估算。</p>
+          </div>
+          <div class="form-grid">
+            <label>
+              月预算（USD）
+              <input id="budget" type="range" min="5000" max="120000" step="1000" value="36000" />
+            </label>
+            <label>
+              目标市场
+              <select id="market">
+                <option value="1.00">美国 / US</option>
+                <option value="0.86">英国 / UK</option>
+                <option value="0.78">德国 / DE</option>
+                <option value="0.68">东南亚 / SEA</option>
+              </select>
+            </label>
+            <label>
+              客单价（USD）
+              <input id="aov" type="number" min="10" max="500" value="72" />
+            </label>
+          </div>
+        </div>
+
+        <div class="budget-card">
+          <div class="budget-result">
+            <div>
+              <span class="pill">预计月销售额</span>
+              <strong id="revenue">$172,800</strong>
+            </div>
+            <div>
+              <span class="pill">预计订单</span>
+              <strong id="orders">2,400</strong>
+            </div>
+          </div>
+          <div class="allocation">
+            <div class="allocation-row"><span>Meta</span><div class="track"><div class="fill" style="--w: 38%"></div></div><strong>38%</strong></div>
+            <div class="allocation-row"><span>Google</span><div class="track"><div class="fill" style="--w: 32%"></div></div><strong>32%</strong></div>
+            <div class="allocation-row"><span>TikTok</span><div class="track"><div class="fill" style="--w: 22%"></div></div><strong>22%</strong></div>
+            <div class="allocation-row"><span>Amazon</span><div class="track"><div class="fill" style="--w: 8%"></div></div><strong>8%</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="planner">
+      <div class="container planner-layout">
+        <div class="planner-form card">
+          <div class="section-head">
+            <h2>投放计划生成器</h2>
+            <p>把市场、目标、预算和产品关键词快速转换成可执行的 Campaign 命名、渠道预算拆分和上线检查清单。</p>
+          </div>
+          <div class="form-grid">
+            <label>
+              产品关键词
+              <input id="plan-product" type="text" value="summer skincare" maxlength="48" />
+            </label>
+            <label>
+              目标市场
+              <select id="plan-market">
+                <option value="US">美国 / US</option>
+                <option value="UK">英国 / UK</option>
+                <option value="DE">德国 / DE</option>
+                <option value="SEA">东南亚 / SEA</option>
+              </select>
+            </label>
+            <label>
+              投放目标
+              <select id="plan-objective">
+                <option value="prospecting">新客冷启动</option>
+                <option value="retargeting">站内再营销</option>
+                <option value="brand">品牌词防守</option>
+              </select>
+            </label>
+            <label>
+              计划月预算（USD）
+              <input id="plan-budget" type="number" min="1000" step="500" value="24000" />
+            </label>
+          </div>
+        </div>
+
+        <div class="planner-output">
+          <div class="plan-hero-card">
+            <span class="pill">Campaign ID</span>
+            <strong id="plan-id">US-PROSPECTING-SUMMER-SKINCARE</strong>
+            <p id="plan-summary">生成中...</p>
+          </div>
+          <div id="plan-channels" class="plan-channel-list" aria-live="polite"></div>
+          <div class="launch-checklist">
+            <div class="card-head">
+              <strong>上线检查清单</strong>
+              <span class="badge">MVP SOP</span>
+            </div>
+            <ul id="launch-checklist"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rules">
+      <div class="container automation-layout">
+        <div>
+          <div class="section-head">
+            <h2>规则引擎 MVP</h2>
+            <p>先不用真实广告 API，也可以把运营 SOP 做成可视化规则：根据 ROAS、CPA、库存和学习期状态，自动给出扩量、观察、暂停或换素材建议。</p>
+          </div>
+          <div class="rule-controls" aria-label="规则筛选">
+            <button class="rule-filter active" type="button" data-filter="all">全部</button>
+            <button class="rule-filter" type="button" data-filter="scale">扩量</button>
+            <button class="rule-filter" type="button" data-filter="watch">观察</button>
+            <button class="rule-filter" type="button" data-filter="pause">止损</button>
+          </div>
+        </div>
+        <div class="rules-panel">
+          <div class="rules-summary">
+            <div><span>Campaigns</span><strong id="rule-count">0</strong></div>
+            <div><span>Avg ROAS</span><strong id="rule-roas">0x</strong></div>
+            <div><span>Budget Shift</span><strong id="rule-budget">$0</strong></div>
+          </div>
+          <div id="rule-list" class="rule-list" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="report">
+      <div class="container">
+        <div class="report-header">
+          <div class="section-head">
+            <h2>投放运营看板</h2>
+            <p>把跨平台指标统一到同一张表，方便日常复盘和自动化规则判断。</p>
+          </div>
+          <button id="export-report" class="btn" type="button">导出 CSV</button>
+        </div>
+        <div class="report-kpis" aria-label="投放报表汇总">
+          <div><span>Active Campaigns</span><strong id="report-count">0</strong></div>
+          <div><span>Total Spend</span><strong id="report-spend">$0</strong></div>
+          <div><span>Weighted ROAS</span><strong id="report-roas">0x</strong></div>
+        </div>
+        <div class="table-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Campaign</th>
+                <th>市场</th>
+                <th>渠道</th>
+                <th>花费</th>
+                <th>ROAS</th>
+                <th>系统建议</th>
+              </tr>
+            </thead>
+            <tbody id="report-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="cta" aria-label="下一步行动">
+        <div>
+          <h2>下一步可以接真实数据源。</h2>
+          <p>静态页面已完成产品雏形；如果要继续做 SaaS，可迁移到 React/Vue，增加登录、API 聚合、规则引擎和报表导出。</p>
+        </div>
+        <a class="btn primary" href="mailto:hello@example.com">预约产品演示</a>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Overseas Ads OS. Demo landing page for overseas ecommerce advertising operations.</div>
+  </footer>
+
+  <script src="assets/app.js"></script>
 </body>
 </html>
